@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Hardhat generated files
+artifacts/
+cache/
+
+# Optional (but safe)
+*.log
+.DS_Store
+Thumbs.db

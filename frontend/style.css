@@ -1,0 +1,137 @@
+/* ===== BODY ===== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #fdf0f5, #f7e6d4);
+  margin: 0;
+  padding: 0;
+  color: #4a3f35;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* ===== TITLE ===== */
+h1 {
+  text-align: center;
+  color: #d63384;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* ===== CARDS (GLASS EFFECT) ===== */
+.card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* ===== INPUTS ===== */
+input {
+  display: block;
+  width: 95%;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #f3c6d3;
+  outline: none;
+  background: #fffafc;
+  color: #4a3f35;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ff8fab;
+  box-shadow: 0 0 5px rgba(255, 143, 171, 0.4);
+}
+
+/* ===== FILE INPUT ===== */
+input[type="file"] {
+  background: #fff;
+  padding: 10px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: linear-gradient(135deg, #ff8fab, #ffb3c6);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff6f91, #ff8fab);
+  transform: scale(1.05);
+}
+
+/* ===== RESULT TEXT ===== */
+p {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #6d4c41;
+}
+
+/* ===== SUCCESS / ERROR COLORS ===== */
+.success {
+  color: #2e7d32;
+}
+
+.error {
+  color: #c62828;
+}
+
+/* ===== SMALL HEADER INSIDE CARD ===== */
+.card h2 {
+  color: #b83280;
+  margin-bottom: 10px;
+}
+
+/* ===== SCROLLBAR (OPTIONAL NICE TOUCH) ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f8a5c2;
+  border-radius: 10px;
+}
+.preview-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin-top: 12px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  display: none;
+  object-fit: contain;
+}
+.preview-img:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+.file-label {
+  font-weight: 600;
+  margin-top: 10px;
+  color: #b83280;
+  display: block;
+}
+h2 {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}

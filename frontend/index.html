@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate DApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🎓 Blockchain Certificate Verification System</h1>
+
+<h2 id="subtitle" style="text-align:center; color:#8d6e63; margin-top:-10px;">
+  🎓 Issuer Dashboard
+</h2>
+  <p style="text-align:center; color:#8d6e63;">
+    Secure Certificate Verification using Blockchain & Hashing
+  </p>
+
+  <!-- NAV -->
+  <div style="text-align:center; margin-bottom:20px;">
+    <button onclick="showSection('issuer')">🎓 Issuer</button>
+    <button onclick="showSection('verifier')">🔍 Verifier</button>
+  </div>
+
+  <!-- ISSUER SECTION -->
+  <div id="issuerSection">
+
+    <button onclick="addBalanceUI()">Add Contract Balance</button>
+
+    <div class="card">
+      <h2>💰 Check Balance</h2>
+      <button onclick="getBalance()">Check Balance</button>
+      <p id="balance"></p>
+    </div>
+
+    <div class="card">
+      <h2>➕ Issue Certificate</h2>
+
+      <input id="id" placeholder="Certificate ID">
+      <input id="name" placeholder="Student Name">
+      <input id="course" placeholder="Course">
+
+      <label class="file-label">📄 Certificate Image</label>
+      <input type="file" id="fileInput" onchange="previewFile()">
+      <img id="preview" class="preview-img">
+
+      <label class="file-label">📊 Excel Upload</label>
+      <input type="file" id="excelInput">
+      <button onclick="uploadExcel()">Upload Excel</button>
+
+      <button onclick="addCert()">Issue Certificate</button>
+    </div>
+
+  </div>
+
+  <!-- VERIFIER SECTION -->
+  <div id="verifierSection" style="display:none;">
+
+    <div class="card">
+      <h2>🔍 Verify Certificate</h2>
+
+      <input id="vid" placeholder="Certificate ID">
+
+      <label class="file-label">📄 Upload Certificate Image</label>
+      <input type="file" id="verifyFile" onchange="previewVerifyFile()">
+      <img id="verifyPreview" class="preview-img">
+
+      <button onclick="verifyCert()">Verify</button>
+
+      <p id="result"></p>
+
+      <label class="file-label">📊 Bulk Verify (Excel)</label>
+      <input type="file" id="verifyExcel">
+      <button onclick="bulkVerify()">Bulk Verify</button>
+    </div>
+    <button onclick="exportPDF()">📄 Export as PDF (Costs Gas)</button>
+
+    <!-- TABLE -->
+    <h2>📋 Verification Results</h2>
+
+    <button onclick="clearTable()">Clear Results</button>
+
+    <table id="resultTable" border="1" style="width:100%; border-collapse: collapse;">
+      <thead>
+        <tr>
+          <th>Certificate No</th>
+          <th>Name</th>
+          <th>Course</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
