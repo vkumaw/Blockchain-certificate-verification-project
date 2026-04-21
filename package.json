@@ -10,6 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "dotenv": "^17.4.2",
     "ethers": "^6.16.0",
     "lite-server": "^2.6.1"
   },
